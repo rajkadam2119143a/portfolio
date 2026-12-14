@@ -308,6 +308,17 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   padding: var(--space-xs) var(--space-sm); margin-bottom: var(--space-md);
   background: var(--color-primary-blue); color: var(--color-grey-900); border-radius: var(--radius-sm);
 }
+.project-badges { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.project-badges .project-tag { margin-bottom: var(--space-md); }
+.project-tag--outline { background: var(--blue-wash); color: var(--on-dark); border: 1px solid var(--blue-line); }
+
+/* Audience split (B2C / B2B) inside the featured project */
+.audience { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); margin-bottom: var(--space-md); }
+.audience-col { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-md) var(--space-lg); }
+.audience-col h4 { font-size: var(--font-size-body); line-height: var(--line-height-body); font-weight: var(--font-weight-semibold); color: var(--color-primary-blue); margin-bottom: var(--space-sm); }
+.audience-col li { position: relative; padding-left: var(--space-md); margin-bottom: var(--space-xs); color: var(--on-dark-2); font-size: var(--font-size-body-small); line-height: var(--line-height-body-small); }
+.audience-col li::before { content: ''; position: absolute; left: 0; top: var(--space-sm); width: var(--space-xs); height: var(--space-xs); background: var(--color-primary-blue); transform: rotate(45deg); }
+@media (max-width: 900px) { .audience { grid-template-columns: 1fr; } }
 
 /* ---- Achievements ------------------------------------------------------ */
 .achieve-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-md); }

@@ -111,7 +111,8 @@
       lifecycles from requirement gathering and architecture through PHP development, deployment, Disaster
       Recovery migrations, and production support. Built custom PHP plugins, AJAX modules, and REST API
       integrations powering large-scale internal platforms including employee engagement portals, assessments,
-      compliance systems, HR portals, and recognition platforms.
+      compliance systems, HR portals, and recognition platforms — as well as public-facing B2B and B2C event
+      platforms with online payments.
     </p>
     <div class="stat-row">
       <div class="stat">
@@ -174,7 +175,7 @@
       <div class="skill-card">
         <h3>Frontend &amp; Integration</h3>
         <div class="tags">
-          <span class="tag">AJAX</span><span class="tag">REST API Integration</span><span class="tag">Chart.js</span><span class="tag">Responsive Design</span>
+          <span class="tag">AJAX</span><span class="tag">REST API Integration</span><span class="tag">Payment Gateways</span><span class="tag">SMS / OTP</span><span class="tag">Chart.js</span><span class="tag">Responsive Design</span>
         </div>
       </div>
       <div class="skill-card skill-card-wide">
@@ -260,10 +261,33 @@
     <div class="project-grid">
 
       <article class="project-card featured">
-        <span class="project-tag">Current · Lead Developer</span>
+        <div class="project-badges">
+          <span class="project-tag">Current · Lead Developer</span>
+          <span class="project-tag project-tag--outline">Public-facing · B2B + B2C</span>
+        </div>
         <h3>TOI Events Platform</h3>
-        <p>Multi-event platform for The Times of India (first event: Half Marathon Jaipur 2026) — WordPress Multisite as a headless CMS and REST API, with a React single-page front end (React + WordPress stack). Each event is its own sub-site on a reusable template, covering runner registration with OTP verification, CCAvenue payments, BIB generation, runner dashboard, QR-based race-day check-in, results and certificates, staff admin, analytics, and an FAQ chatbot.</p>
-        <div class="tags"><span class="tag">PHP</span><span class="tag">WordPress Multisite</span><span class="tag">React</span><span class="tag">REST API</span><span class="tag">CCAvenue</span></div>
+        <p>A public-facing, payment-enabled multi-event platform for The Times of India — not an internal tool (first event: Half Marathon Jaipur 2026). WordPress Multisite serves as a headless CMS and REST API behind a React single-page front end; each event is its own sub-site on a reusable template.</p>
+        <div class="audience">
+          <div class="audience-col">
+            <h4>B2C — Runners &amp; the public</h4>
+            <ul>
+              <li>Registration with email and mobile OTP (SMSCountry SMS gateway)</li>
+              <li>Online payments through CCAvenue and Paytm, with status checks and refunds</li>
+              <li>BIB numbers with signed QR and barcode, runner dashboard and kit tracking</li>
+              <li>Results search, certificates, route map and FAQ chatbot</li>
+            </ul>
+          </div>
+          <div class="audience-col">
+            <h4>B2B — Organisers, sponsors &amp; partners</h4>
+            <ul>
+              <li>No-code website admin with role-based access: Super Admin, Event Admin, volunteers</li>
+              <li>Network-wide payment and SMS gateway configuration, shared by every event</li>
+              <li>Per-event branding (colours, fonts), sponsor strip and cross-event analytics</li>
+              <li>Results upload, race-day QR scanning and email replies to enquiries</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">WordPress Multisite</span><span class="tag">React</span><span class="tag">REST API</span><span class="tag">CCAvenue</span><span class="tag">Paytm</span><span class="tag">SMS OTP</span></div>
       </article>
 
       <article class="project-card">
